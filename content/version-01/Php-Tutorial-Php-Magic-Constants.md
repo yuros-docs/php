@@ -1,10 +1,11 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "PHP Magic Constants"
 group: "php"
 sorts: 43
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "An explanation of the nine built-in PHP Magic Constants such as __LINE__, __FILE__, __DIR__, __FUNCTION__, and __CLASS__ whose values change based on context."
 ---
 
