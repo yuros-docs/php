@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:18:00+07:00
+date: 2026-12-30T06:38:00+07:00
 title: "Fungsi Matematika PHP (PHP Math Functions)"
 group: "PHP"
 sorts: 1
@@ -183,7 +183,7 @@ Jika tidak diberikan argumen, `rand()` menghasilkan bilangan dalam rentang yang 
 
 Untuk kebutuhan keamanan seperti token atau kode autentikasi, gunakan `random_int()` daripada `rand()` karena `random_int()` dirancang untuk menghasilkan angka acak yang aman secara kriptografis.
 
-## Attributes
+## Attribute
 
 Bagian ini merangkum fungsi matematika utama yang tersedia dalam PHP.
 
@@ -364,7 +364,7 @@ Hal penting yang perlu diingat:
 - Gunakan `rand()` untuk menghasilkan angka acak biasa.
 - Gunakan `random_int()` jika angka acak diperlukan untuk tujuan keamanan.
 
-## Specifications
+## Spesifications
 
 - **Bahasa pemrograman:** PHP.
 - **Kategori:** Fungsi matematika bawaan.
@@ -377,7 +377,7 @@ Hal penting yang perlu diingat:
 - **Fungsi acak untuk keamanan:** `random_int()`.
 - **Ekstensi tambahan:** Fungsi-fungsi yang dibahas merupakan bagian dari fungsi inti PHP dan tidak memerlukan instalasi ekstensi matematika tambahan.
 
-## Compatibility
+## Compability
 
 | Fungsi | Ketersediaan |
 |---|---|
