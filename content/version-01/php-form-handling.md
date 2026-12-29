@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:49:00+07:00
 title: "PHP Form Handling"
 group: "PHP"
 sorts: 75
 terms: "programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "How PHP forms work to receive user input, send information using the GET and POST methods, and display the data that has been submitted"
 ---  
 
