@@ -3,7 +3,7 @@
 date: 2026-12-27T01:59:00+07:00
 title: "PHP Variables Code Challenge"
 group: "php"
-sorts: 6
+sorts: 71
 terms: "programming"
 owner: "Aylaffaiqa"
 description: "Translation and solution for the PHP Variables Code Challenge, including five examples of code implementation and their corresponding outputs"
