@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27 09:00:00 +0700
 title: PHP Numbers Code Challenge
-group: PHP TUtorial
-sorts: 1
+group: PHP Tutorial
+sorts: 48
 terms: Programming, php, numbers, integer, float
 owner: Shofi Naqiyya Zahida
 description: Practice using numbers and data type checking functions in PHP.
@@ -19,7 +19,7 @@ Fungsi `is_int()` digunakan untuk memeriksa apakah suatu nilai termasuk `integer
 ### 3. var_dump()
 Fungsi `var_dump()` digunakan untuk menampilkan tipe data dan nilai suatu variabel.
 ### 4. intval()
-Fungsi `intval()` digunakan untuk mengubah nilai menjadi `integer.` Angka di belakang desimal akan dihilangkan.
+Fungsi `intval()` digunakan untuk mengubah nilai menjadi `integer`. Angka di belakang desimal akan dihilangkan.
 ## Example
 ### 1. Contoh Code Challenge
 Instruksi:
@@ -29,7 +29,7 @@ Instruksi:
 3. Tampilkan hasil perubahan $b menjadi integer menggunakan intval() dan echo.
 ```
 Hasil:
-```
+```php
 <?php
 $a = 5;
 $b = 5.34;
@@ -39,14 +39,14 @@ echo intval($b);
 ?>
 ```
 Output:
-```
+```text
 bool(true)
 5
 ```
 ### 2. Memeriksa Integer
 
 Buat variabel $angka bernilai 10, lalu periksa tipe datanya.
-```
+```php
 <?php
 $angka = 10;
 
@@ -54,12 +54,12 @@ var_dump(is_int($angka));
 ?>
 ```
 Output:
-```
+```text
 bool(true)
 ```
 ### 3. Memeriksa Float
 Buat variabel $nilai bernilai 7.25, lalu periksa apakah termasuk integer.
-```
+```php
 <?php
 $nilai = 7.25;
 
@@ -67,26 +67,25 @@ var_dump(is_int($nilai));
 ?>
 ```
 Output:
-```
+```text
 bool(false)
 ```
 ### 4. Mengubah Float Menjadi Integer
 Buat variabel $harga bernilai 19.85, lalu ubah menjadi integer.
-```
+```php
 <?php
 $harga = 19.85;
 
 echo intval($harga);
 ?>
 ```
-
 Output:
-```
+```text
 19
 ```
 ### 5. Memeriksa dan Mengubah Angka
 Buat $x bernilai 15 dan $y bernilai 8.75. Periksa tipe $y, lalu tampilkan nilainya sebagai integer.
-```
+```php
 <?php
 $x = 15;
 $y = 8.75;
@@ -96,7 +95,7 @@ echo intval($y);
 ?>
 ```
 Output:
-```
+```text
 bool(false)
 8
 ```
@@ -104,16 +103,14 @@ bool(false)
 PHP Numbers Code Challenge tidak secara khusus membahas keamanan dan privasi. Namun, pemeriksaan tipe data dapat membantu memastikan nilai yang diproses sesuai dengan kebutuhan program. Validasi input tetap diperlukan apabila angka berasal dari pengguna untuk menghindari data yang tidak sesuai.
 ## Technical Summary
 Fungsi `is_int()` memeriksa tipe `integer`, `var_dump()` menampilkan tipe data dan nilainya, sedangkan `intval()` mengubah nilai menjadi `integer.`
-## Spesifications
-Spesifikasi teknologi yang digunakan meliputi:
-
+## Specifications
 - Programming Language: PHP.
 - Data Types: Integer dan Float.
 - Type Checking: Menggunakan fungsi `is_int()`.
 - Value Inspection: Menggunakan fungsi `var_dump()`.
 - Type Conversion: Menggunakan fungsi `intval()`.
 - Output: Menggunakan perintah `echo` dan `var_dump()`.
-## Compability
+## Compatibility
 | Component | Compatibility |
 |:---|:---|
 | PHP | Mendukung penggunaan tipe data integer dan float. |
