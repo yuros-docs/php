@@ -4,7 +4,7 @@ title: "MySQL Select Data"
 group: "PHP"
 sorts: 123
 terms: "programming"
-owner: "Lulu Nafisha Lauda"
+owner: "lulu-nafisha-lauda"
 description: "A complete guide on selecting data from a MySQL database using PHP (MySQLi and PDO), including SELECT queries, fetching associative arrays, and displaying results."
 ---
 
