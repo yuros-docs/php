@@ -9,7 +9,7 @@ description: "Example of code challenge exception in PHP"
 ---  
 
 ## Example
-### Code Challenge 1
+### Code Snippet 1
 ```php
 <?php
 try {
@@ -27,7 +27,7 @@ try {
 }
 ?>
 ```
-### Code Challenge 2
+### Code Snippet 2
 ```php
 <?php
 try {
@@ -44,7 +44,7 @@ try {
 }
 ?>
 ```
-### Code Challenge 3
+### Code Snippet 3
 ```php
 <?php
 try {
@@ -61,7 +61,7 @@ try {
 }
 ?>
 ```
-### Code Challenge 4
+### Code Snippet 4
 ```php
 <?php
 try {
@@ -78,7 +78,7 @@ try {
 }
 ?>
 ```
-### Code Challenge 5
+### Code Snippet 5
 ```php
 <?php
 try {
