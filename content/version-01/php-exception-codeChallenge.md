@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:51:00+07:00
 title: "PHP Exception Code challenge"
 group: "PHP"
 sorts: 82
 terms: "programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "Example of code challenge exception in PHP"
 ---  
 
