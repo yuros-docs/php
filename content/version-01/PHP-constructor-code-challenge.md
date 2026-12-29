@@ -133,7 +133,31 @@ Output:
 ```
 Samsung costs 3000000
 ```
+## Security and Privacy
+PHP Constructor Code Challenge tidak secara khusus membahas keamanan dan privasi. Namun, dalam penerapan OOP, penggunaan properti dengan visibilitas yang sesuai seperti `public`, `protected`, dan `private` dapat membantu mengatur akses terhadap data object.
+
+Data yang diberikan melalui constructor juga perlu divalidasi apabila berasal dari input pengguna.
 ## Technical Summary
 `Constructor __construct()` digunakan untuk memberikan nilai awal pada properti saat object dibuat. Properti dapat diakses menggunakan $this, sedangkan object dibuat dengan keyword new.
+## Spesifications
+Spesifikasi teknologi yang digunakan meliputi:
+
+- Programming Language: PHP.
+- Programming Paradigm: Object-Oriented Programming (OOP).
+- Class: Digunakan untuk mendefinisikan struktur object.
+- Constructor: Menggunakan metode khusus `__construct()`.
+- Properties: Digunakan untuk menyimpan nilai dalam object.
+- Object Instantiation: Menggunakan keyword `new`.
+- Property Access: Menggunakan operator `->` untuk mengakses properti object.
+## Compability
+| Component | Compatibility |
+|:---|:---|
+| PHP | Menggunakan bahasa pemrograman PHP yang mendukung OOP. |
+| PHP 5 | Mendukung penggunaan constructor `__construct()`. |
+| PHP 7 | Mendukung class, properties, object, dan constructor. |
+| PHP 8 | Mendukung penggunaan constructor dan fitur OOP lainnya. |
+| Web Server | Dapat dijalankan melalui server yang mendukung PHP. |
+| PHP CLI | Dapat dijalankan melalui Command Line Interface PHP. |
+
 ## Reference
 W3Schools. (n.d.). _PHP constructor code challenge._ [W3school](https://www.w3schools.com/php/php_challenges_oop_constructor.asp)
