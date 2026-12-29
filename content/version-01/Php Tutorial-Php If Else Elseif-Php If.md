@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T08:35:00+07:00
 title: "PHP If Statements"
 group: "PHP If... Else... Elseif"
 sorts: 28
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "An overview of conditional if statements, strict comparison operators, and logical expressions in PHP."
 ---
