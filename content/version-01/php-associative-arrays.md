@@ -5,7 +5,7 @@ group: "PHP"
 sorts: 5
 terms: "Programing"
 owner: Nayla Izzati
-description: "An introduction to displaying text in, line breaks and basic output examples"
+description: "Create, access, and modify PHP associative arrays using named keys to store and retrieve values"
 ---
 
 ## General
