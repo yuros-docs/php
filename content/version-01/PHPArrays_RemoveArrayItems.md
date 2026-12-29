@@ -3,7 +3,7 @@ date: 2026-12-29
 title: "PHP Remove Array Items"
 group: "PHP"
 sorts: 10
-terms: "programing"
+terms: "programming"
 owner: Syifa Nayla Putri
 description: "Dokumentasi cara menghapus item array pada PHP"
 ---
@@ -25,7 +25,7 @@ PHP menyediakan beberapa cara untuk menghapus item dari *array*. Pilihannya berg
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Menghapus beberapa item dengan `array_splice()`.
 
@@ -46,7 +46,7 @@ Array
 )
 ```
 
-### code snipet 2
+### code snippet 2
 
 Menghapus dengan `unset()`, lalu merapikan indeks.
 
@@ -73,7 +73,7 @@ Array
 )
 ```
 
-### code snipet 3
+### code snippet 3
 
 Menghapus item pada *associative array*.
 
@@ -94,7 +94,7 @@ Array
 )
 ```
 
-### code snipet 4
+### code snippet 4
 
 Menghapus berdasarkan nilai dengan `array_diff()`.
 
@@ -115,7 +115,7 @@ Array
 )
 ```
 
-### code snipet 5
+### code snippet 5
 
 Menghapus item terakhir dan pertama.
 
@@ -161,7 +161,7 @@ Array
 | Sintaks `[]` | Tersedia sejak PHP 5.4 |
 | Ekstensi file | `.php` |
 
-## Compability
+## Compatibility
 
 | Teknologi | Keterangan |
 |---|---|
