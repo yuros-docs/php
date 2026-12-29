@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29T09:29:00+0700
+date: 2026-12-29T09:29:00+07:00
 title: "PHP Installation"
 group: "PHP Tutorial"
 sorts: 33
-terms: ["programming"]
-owner: ["Kayla Muthmainnah"]
+terms: "programming"
+owner: "Kayla Muthmainnah"
 description: "Translation and documentation on how to set up a development environment and install PHP"
 ---
 
