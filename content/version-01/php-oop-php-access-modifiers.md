@@ -5,7 +5,7 @@ group: "PHP"
 sorts: 95
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "Explanation of public, protected, and private access modifiers for properties and methods in PHP OOP."
+description: "Penjelasan mengenai modifier akses public, protected, dan private untuk properti serta metode dalam OOP PHP."
 ---
 
 ## General
