@@ -3,7 +3,7 @@ date: 2026-12-28T12:00:00+07:00
 title: "PHP Operators"
 group: "PHP"
 sorts: 51
-terms: "programing"
+terms: "programming"
 owner: "Davina Shafa Malika"
 description: "Operator groups in PHP for calculating, comparing, and combining values"
 ---
@@ -34,7 +34,7 @@ description: "Operator groups in PHP for calculating, comparing, and combining v
 
 ## Example
 
-###  code snipet 1: Total Belanja
+### Code snippet 1: Total Belanja
 ```php
 <?php
 $harga = 5000;
@@ -43,7 +43,7 @@ echo $harga * $jumlah; // 15000
 ?>
 ```
 
-###  code snipet 2: Ganjil atau Genap
+### Code snippet 2: Ganjil atau Genap
 ```php
 <?php
 $angka = 7;
@@ -51,7 +51,7 @@ echo $angka % 2 == 0 ? "Genap" : "Ganjil"; // Ganjil
 ?>
 ```
 
-###  code snipet 3: Perbandingan Nilai dan Tipe
+### Code snippet 3: Perbandingan Nilai dan Tipe
 ```php
 <?php
 var_dump(10 == "10");  // bool(true)
@@ -59,7 +59,7 @@ var_dump(10 === "10"); // bool(false)
 ?>
 ```
 
-###  code snipet 4: Menggabungkan Teks
+### Code snippet 4: Menggabungkan Teks
 ```php
 <?php
 $sapaan = "Halo, ";
@@ -68,7 +68,7 @@ echo $sapaan; // Halo, Rina
 ?>
 ```
 
-###  code snipet 5: Nama Cadangan
+### Code snippet 5: Nama Cadangan
 ```php
 <?php
 $nama = $_GET["nama"] ?? "Tamu";
@@ -86,12 +86,12 @@ echo htmlspecialchars($nama); // Tamu, jika parameter tidak ada
 
 - `&&` dan `||` memiliki prioritas lebih tinggi daripada `=`, sedangkan `and` dan `or` lebih rendah.
 
-## Spesifications
+## Specifications
 
 - Bahasa: PHP
 - `<=>` dan `??` tersedia sejak PHP 7
 
-## Compability
+## Compatibility
 
 | Teknologi | Dukungan | Keterangan |
 |---|---|---|
