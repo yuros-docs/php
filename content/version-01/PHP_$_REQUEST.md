@@ -4,7 +4,7 @@ title: "PHP $_REQUEST Superglobal"
 group: "PHP Superglobals"
 sorts: 63
 terms: "programing"
-owner: Azmia El Fakhira Averus
+owner: azmia-el-Fakhira-averus
 description: "Explanation of the PHP $_REQUEST superglobal across GET, POST, and COOKIE sources, input sanitization, and security notes based on W3Schools."
 ---
 
