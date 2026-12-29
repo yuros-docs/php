@@ -1,0 +1,191 @@
+---
+date: 2026-12-27T09:00:00+07:00
+title: "PHP Superglobal $_POST"
+group: "PHP"
+sorts: 62
+terms: "programming"
+owner: Pasha Haikal Rabbaani
+description: "Penggunaan superglobal $_POST untuk menerima data formulir HTML di PHP."
+---
+
+## General
+
+### PHP `$_POST`
+Superglobal `$_POST` mengandung sebuah *array* variabel yang diterima melalui metode HTTP POST.
+
+PHP superglobals adalah variabel bawaan yang selalu dapat diakses di semua cakupan (*scope*)!
+
+### `$_POST` dalam Formulir HTML
+Sebuah formulir HTML mengirimkan data melalui metode HTTP POST jika atribut `method` pada formulir diatur ke `"post"`.
+
+Sebagai demonstrasi, kita mulai dengan membuat formulir HTML sederhana:
+
+File HTML:
+```html
+<html>
+<body>
+
+<form method="post" action="demo_request.php">
+  Name: <input type="text" name="fname">
+  <input type="submit">
+</form>
+
+</body>
+</html>
+```
+
+Ketika pengguna mengklik tombol *submit*, data formulir akan dikirim ke file PHP yang ditentukan dalam atribut `action` pada tag `<form>`.
+
+Di dalam file PHP, kita dapat menggunakan variabel `$_POST` untuk mengambil nilai dari kolom input tersebut.
+
+File PHP:
+```php
+$name = htmlspecialchars($_POST['fname']);
+echo $name;
+```
+
+>**Catatan:** Selalu validasi dan sanitasi semua data yang dikumpulkan dari superglobal seperti `$_POST` sebelum menggunakannya, untuk mencegah kerentanan keamanan seperti serangan XSS. Fungsi `htmlspecialchars()` yang digunakan di atas adalah salah satu caranya. Penyaringan yang lebih kuat dapat dilakukan dengan menggunakan fungsi *filter* PHP.
+
+### Menggabungkannya
+Pada contoh di bawah ini, kita menempatkan formulir HTML dan kode PHP di dalam file PHP yang sama:
+
+**Contoh**
+```php
+<html>
+<body>
+
+<form method="POST" action="<?php echo $_SERVER['PHP_SELF'];?>">
+  Name: <input type="text" name="fname">
+  <input type="submit">
+</form>
+
+<?php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+  $name = htmlspecialchars($_POST['fname']);
+  if (empty($name)) {
+    echo "Name is empty";
+  } else {
+    echo $name;
+  }
+}
+?>
+
+</body>
+</html>
+```
+
+## Attribute
+
+| Atribut | Keterangan |
+| :--- | :--- |
+| Bahasa pemrograman | PHP |
+| Tingkat | -- |
+| Prasyarat | -- |
+| Materi sebelumnya | PHP $_REQUEST |
+| Materi lanjutan | PHP $_GET |
+| Tags | -- |
+
+## Example
+
+### Code Snippet 1: Mengambil Nilai dari `$_POST` Sederhana
+```php
+<?php
+// Simulasi data POST yang dikirim dari form: fname=Joyboy
+$_POST['fname'] = "Joyboy";
+
+$nama = $_POST['fname'];
+echo "Halo, " . htmlspecialchars($nama) . "!";
+?>
+```
+**Output:**
+```text
+Halo, Joyboy!
+```
+
+### Code Snippet 2: Memeriksa Apakah Input `$_POST` Kosong
+```php
+<?php
+$_POST['email'] = "";
+
+if (empty($_POST['email'])) {
+  echo "Error: Kolom email wajib diisi.";
+} else {
+  echo "Email diterima: " . htmlspecialchars($_POST['email']);
+}
+?>
+```
+**Output:**
+```text
+Error: Kolom email wajib diisi.
+```
+
+### Code Snippet 3: Menggunakan *Null Coalescing Operator* (`??`) untuk Nilai Default
+```php
+<?php
+// Simulasi tidak ada key 'kota' di $_POST
+$_POST = ["nama" => "Imu"];
+
+$nama = $_POST['nama'] ?? "Anonim";
+$kota = $_POST['kota'] ?? "Tidak diketahui";
+
+echo "Nama: $nama | Kota: $kota";
+?>
+```
+**Output:**
+```text
+Nama: Imu | Kota: Tidak diketahui
+```
+
+### Code Snippet 4: Memeriksa Metode Request dengan `$_SERVER['REQUEST_METHOD']`
+```php
+<?php
+$_SERVER["REQUEST_METHOD"] = "POST";
+$_POST['kode_buku'] = "005.133";
+
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
+  echo "Memproses pencarian kode buku: " . htmlspecialchars($_POST['kode_buku']);
+} else {
+  echo "Gunakan metode POST untuk mengirim data.";
+}
+?>
+```
+**Output:**
+```text
+Memproses pencarian kode buku: 005.133
+```
+
+### Code Snippet 5: Mengamankan Output dari Skrip HTML (XSS) dengan `htmlspecialchars()`
+```php
+<?php
+$_POST['komentar'] = "<script>alert('XSS');</script>";
+
+$komentarAman = htmlspecialchars($_POST['komentar']);
+echo "Komentar: " . $komentarAman;
+?>
+```
+**Output:**
+```text
+Komentar: &lt;script&gt;alert(&#039;XSS&#039;);&lt;/script&gt;
+```
+
+## Security and Privacy
+
+- Selalu validasi dan sanitasi semua data dari `$_POST` sebelum digunakan, untuk mencegah kerentanan seperti *Cross-Site Scripting* (XSS).
+- `htmlspecialchars()` adalah salah satu cara mengamankan data sebelum ditampilkan.
+- Penyaringan yang lebih kuat dapat dilakukan dengan fungsi *filter* PHP.
+
+## Technical Summary
+
+--
+
+## Specifications
+
+--
+
+## Compatibility
+
+--
+
+## Reference
+
+- W3Schools. (n.d.). *PHP $_POST superglobal*. Retrieved December 27, 2026, from https://www.w3schools.com/php/php_superglobals_post.asp
