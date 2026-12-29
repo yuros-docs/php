@@ -1,4 +1,3 @@
-
 ---
 date: 2026-12-27T01:59:00+07:00
 title: "PHP Variables Code Challenge"
