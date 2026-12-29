@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-28 16:55:00 +0700
 title: "PHP Form Validation"
 group: "PHP"
 sorts: 2
-terms: "programming"
+terms: "query language"
 owner: "Firsya Faridah"
 description: "Validating and securing HTML form input with PHP."
 ---
@@ -14,11 +14,11 @@ Validasi formulir berarti memeriksa data dari pengguna sebelum dipakai, supaya d
 
 Aturan pada contoh formulir:
 
-- **Name:** wajib, hanya huruf dan spasi
+- **Nama:** wajib, hanya huruf dan spasi
 - **E-mail:** wajib, harus alamat email yang sah
 - **Website:** opsional, jika diisi harus URL yang sah
-- **Comment:** opsional, berupa teks beberapa baris
-- **Gender:** wajib dipilih salah satu
+- **Komentar:** opsional, berupa teks beberapa baris
+- **Jenis kelamin:** wajib dipilih salah satu
 
 ### Contoh dari W3Schools (Diadaptasi)
 
