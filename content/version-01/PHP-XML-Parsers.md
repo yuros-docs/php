@@ -87,11 +87,11 @@ Saat memproses XML dari pengguna atau sumber luar, pastikan parser tidak memuat 
 - Pakai SimpleXML untuk parsing sehari-hari yang sederhana.
 - Pakai Expat untuk file sangat besar agar hemat memori. Baca file sedikit demi sedikit, jangan sekaligus.
 
-## Specifications
+## Spesifications
 - Bahasa: PHP
 - Ekstensi: libxml, SimpleXML, DOM, XML Parser (Expat)
 
-## Compatibility
+## Compability
 
 | Teknologi / Versi PHP | Status Kompatibilitas | Keterangan                    |
 |-----------------------|-----------------------|-------------------------------| 
