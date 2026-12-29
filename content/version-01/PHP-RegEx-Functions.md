@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 10:56:00 +0700
 tittle: "PHP RegEx Functions"
 Group: "PHP"
 sorts: 53
