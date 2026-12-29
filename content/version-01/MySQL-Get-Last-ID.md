@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T21:49:16+07:00
 title: "MySQL Get Last ID"
 group: "PHP"
 sorts: 1
