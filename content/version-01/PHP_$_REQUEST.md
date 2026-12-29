@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 12:30+07:00
+date: 2026-12-24T12:30:00+07:00
 title: "PHP $_REQUEST Superglobal"
 group: "PHP Superglobals"
 sorts: 63
@@ -9,7 +9,7 @@ description: "Explanation of the PHP $_REQUEST superglobal across GET, POST, and
 ---
 
 ## General
-`$_REQUEST` adalah variabel superglobal PHP yang dapat diakses dari semua *scope* dan menampung data dari formulir yang dikirim, *query string* URL, serta *cookie* HTTP—secara praktis menggabungkan isi dari `$_GET`, `$_POST`, dan `$_COOKIE`. Data diakses menggunakan kunci sesuai atribut `name` pada input form, parameter URL, atau nama cookie, baik untuk *POST request* maupun *GET request*[cite: 13].
+`$_REQUEST` adalah variabel superglobal PHP yang dapat diakses dari semua *scope* dan menampung data dari formulir yang dikirim, *query string* URL, serta *cookie* HTTP—secara praktis menggabungkan isi dari `$_GET`, `$_POST`, dan `$_COOKIE`. Data diakses menggunakan kunci sesuai atribut `name` pada input form, parameter URL, atau nama cookie, baik untuk *POST request* maupun *GET request*.
 
 ## Attribute
 | Atribut / Variabel | Deskripsi |
@@ -18,7 +18,7 @@ description: "Explanation of the PHP $_REQUEST superglobal across GET, POST, and
 | **`$_SERVER['REQUEST_METHOD']`** | Mengecek metode HTTP yang sedang dipakai (misalnya `"POST"`) |
 | **`$_SERVER['PHP_SELF']`** | Mengarahkan atribut `action` form ke berkas PHP itu sendiri |
 | **`htmlspecialchars()`** | Mengonversi karakter khusus agar aman saat ditampilkan ke HTML |
-| **`empty()`** | Memeriksa apakah nilai input kosong setelah diambil[cite: 13] |
+| **`empty()`** | Memeriksa apakah nilai input kosong setelah diambil |
 
 ## Example
 
@@ -66,14 +66,14 @@ echo $emailAman !== "" ? $emailAman : "Email belum diisi";
 
 ## Security and Privacy
 - Karena `$_REQUEST` menggabungkan beberapa sumber (`GET`, `POST`, dan `COOKIE`), penggunaan tanpa kehati-hatian dapat memicu celah keamanan; bila memungkinkan, gunakan superglobal yang lebih spesifik (`$_GET`, `$_POST`, atau `$_COOKIE`). - Selalu lakukan validasi dan sanitasi data sebelum digunakan (misalnya dengan `htmlspecialchars()` atau fungsi filter PHP) untuk mencegah serangan seperti XSS[cite: 13].  ## Technical Summary - Nilai yang masuk lewat `$_REQUEST` dapat berasal dari *body* form (`method="post"`), *query string* URL (`method="get"` atau tautan `<a href="...">`), maupun *cookie*.
-- Pemeriksaan `empty()` membantu mendeteksi input kosong sebelum memproses logika lanjutan[cite: 13].
+- Pemeriksaan `empty()` membantu mendeteksi input kosong sebelum memproses logika lanjutan.
 
 ## Spesifications
 - Bahasa: PHP (Superglobal `$_REQUEST`).
-- Sumber data tercakup: `$_GET`, `$_POST`, `$_COOKIE`[cite: 13].  
+- Sumber data tercakup: `$_GET`, `$_POST`, `$_COOKIE`.  
 
 ## Compability 
-- Tersedia sebagai variabel bawaan di lingkungan PHP standar yang mendukung superglobal. - Perilaku pemrosesan tetap bergantung pada konfigurasi server dan sanitasi input di sisi aplikasi[cite: 13].  
+- Tersedia sebagai variabel bawaan di lingkungan PHP standar yang mendukung superglobal. - Perilaku pemrosesan tetap bergantung pada konfigurasi server dan sanitasi input di sisi aplikasi.  
 
 ## Reference 
 - W3Schools. (n.d.). PHP $_REQUEST superglobal. W3Schools. [https://www.w3schools.com/php/php_superglobals_request.asp]
