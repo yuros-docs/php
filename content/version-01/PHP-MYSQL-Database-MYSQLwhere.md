@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 12:03:00 +0700
 tittle: "PHP MYSQL Database MYSQL Where"
 Group: "PHP"
 sorts: 125
