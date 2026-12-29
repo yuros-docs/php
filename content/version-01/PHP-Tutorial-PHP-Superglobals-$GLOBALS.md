@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T08:37:00+07:00
 title: "PHP $GLOBALS"
 group: "PHP Superglobals"
 sorts: 65
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "How to read and modify global variables from within functions or methods in PHP using the $GLOBALS superglobal array."
 ---
