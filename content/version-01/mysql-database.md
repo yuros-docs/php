@@ -2,7 +2,7 @@
 date: 2026-12-27T01:49:00+07:00
 title: "PHP MySQL Database"
 group: "php"
-sorts: 1
+sorts: 89
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi PHP MySQL Database beserta contoh penerapan kode dan output-nya."
