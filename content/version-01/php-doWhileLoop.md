@@ -110,5 +110,5 @@ do {
 ?>
 ```
 
-## Referensi
+## Reference
 * W3Schools. (n.d.). PHP do while loop. https://www.w3schools.com/php/php_looping_do_while.asp
