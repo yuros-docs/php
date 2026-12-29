@@ -52,7 +52,38 @@ Contoh berikut melewati 3 data pertama, kemudian mengambil 3 data berikutnya dar
 $sql = "SELECT * FROM Products LIMIT 3 OFFSET 3";
 ?>
 ```
+## Security and Privacy
+Penggunaan `LIMIT` dan `OFFSET` tidak secara langsung menyediakan fitur keamanan atau perlindungan privasi. Keduanya hanya mengatur jumlah dan posisi data yang diambil dari database.
+
+Dalam penggunaannya, query SQL tetap perlu memperhatikan keamanan, terutama ketika menggunakan input dari pengguna. Penggunaan prepared statements dapat membantu mengurangi risiko SQL injection.
+## Specifications
+Spesifikasi teknologi yang digunakan meliputi:
+
+- Programming Language: PHP.
+- Database Management System: MySQL.
+- SQL Statement: SELECT.
+- LIMIT: Menentukan jumlah maksimum baris yang ditampilkan.
+- OFFSET: Menentukan jumlah baris yang dilewati sebelum pengambilan data.
+- Query Format: Mendukung penggunaan LIMIT dengan OFFSET maupun format koma.
 ## Technical Summary
 `LIMIT` digunakan untuk membatasi jumlah data yang ditampilkan, sedangkan `OFFSET` menentukan posisi awal pengambilan data. Keduanya membantu menampilkan data secara bertahap dari tabel MySQL.
+## Specifications
+Spesifikasi teknologi yang digunakan meliputi:
+
+- Programming Language: PHP.
+- Database Management System: MySQL.
+- SQL Statement: SELECT.
+- LIMIT: Menentukan jumlah maksimum baris yang ditampilkan.
+- OFFSET: Menentukan jumlah baris yang dilewati sebelum pengambilan data.
+- Query Format: Mendukung penggunaan LIMIT dengan OFFSET maupun format koma.
+## Compability
+| Component | Compatibility |
+|---|---|
+| PHP | Digunakan untuk menjalankan kode PHP yang berisi query SQL. |
+| MySQL | Mendukung penggunaan LIMIT dan OFFSET dalam perintah SELECT. |
+| SQL SELECT | LIMIT digunakan untuk membatasi hasil pengambilan data. |
+| MySQLi | Dapat digunakan untuk menjalankan query MySQL melalui PHP. |
+| PDO | Dapat digunakan untuk menjalankan query database melalui PHP Data Objects. |
+| Pagination | Mendukung pengambilan data secara bertahap berdasarkan jumlah dan posisi baris. |
 ## Reference
 W3Schools. (n.d.). _PHP MySQL limit data selections._ [W3schools](https://www.w3schools.com/php/php_mysql_select_limit.asp)
