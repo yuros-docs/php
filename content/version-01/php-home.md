@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:20:00+07:00
+date: 2026-12-29T21:41:00+07:00
 title: "Belajar Mudah dengan PHP Tryit"
 group: "PHP"
 sorts: 1
@@ -57,7 +57,7 @@ Secara umum, editor daring memiliki beberapa bagian:
 5. **Exercise:** Bagian latihan untuk menguji pemahaman.
 6. **Quiz:** Kuis untuk mengevaluasi materi yang telah dipelajari.
 
-### 3. Cara Menggunakan PHP Tryit
+### 3. PHP Tryit
 
 Langkah-langkah umum menggunakan editor PHP Tryit:
 
@@ -71,7 +71,7 @@ Langkah-langkah umum menggunakan editor PHP Tryit:
 
 Dengan cara ini, pengguna dapat memahami hubungan antara kode program dan hasil yang ditampilkan.
 
-### 4. Menulis Kode PHP
+### 4. Kode PHP
 
 Kode PHP biasanya ditulis menggunakan tag pembuka `<?php`.
 
@@ -128,7 +128,7 @@ Pada contoh tersebut:
 - PHP digunakan untuk menghasilkan teks secara dinamis.
 - Browser menampilkan hasil HTML yang dikirimkan oleh server.
 
-### 6. Latihan dan Kuis
+### 6. Latihan
 
 Latihan dan kuis dapat digunakan untuk menguji pemahaman setelah mempelajari materi PHP.
 
@@ -166,7 +166,7 @@ Editor daring memiliki beberapa keuntungan bagi pemula:
 
 Namun, editor daring tetap memiliki keterbatasan. Tidak semua editor menyediakan akses ke database, penyimpanan file permanen, atau konfigurasi server secara bebas.
 
-## Attributes
+## Attribute
 
 Bagian ini merangkum elemen dan istilah yang umum ditemukan ketika menggunakan editor PHP Tryit.
 
@@ -357,7 +357,7 @@ Hal penting yang perlu diingat:
 - Latihan dan kuis membantu pengguna memahami materi.
 - Editor daring cocok untuk pembelajaran dasar, tetapi tidak selalu menggantikan lingkungan pengembangan lokal.
 
-## Specifications
+## Spesifications
 
 - **Bahasa pemrograman:** PHP.
 - **Jenis fasilitas:** Editor kode daring.
@@ -368,8 +368,7 @@ Hal penting yang perlu diingat:
 - **Fitur pembelajaran:** Latihan, kuis, dan pelacakan progres jika disediakan.
 - **Penggunaan:** Pembelajaran sintaks dasar dan eksperimen kode PHP.
 
-## Compatibility
-
+## Compability
 | Komponen | Keterangan |
 |---|---|
 | Browser | Dapat digunakan melalui browser modern yang didukung situs penyedia. |
