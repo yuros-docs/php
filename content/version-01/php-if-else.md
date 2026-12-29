@@ -9,7 +9,7 @@ description: "Conditional statements in PHP including if, elseif, and else, to e
 ---
 
 ## General
-PHP ``if...else`` adalah pernyataan percabangan yang digunakan untuk menjalankan kode berdasarkan kondisi tertentu. Pernyataan ``if`` digunakan untuk menjalankan kode apabila kondisi bernilai benar (true). Sementara itu, ``if...else`` memungkinkan program menjalankan kode yang berbeda ketika kondisi benar atau salah. Adapun ``if...elseif...else`` digunakan untuk memeriksa beberapa kondisi sehingga program dapat menjalankan kode sesuai dengan kondisi yang terpenuhi.
+PHP ``if...else`` adalah pernyataan percabangan yang digunakan untuk menjalankan kode berdasarkan kondisi tertentu. Pernyataan ``if`` digunakan untuk menjalankan kode apabila kondisi bernilai benar (true). Sementara itu, ``if...else`` memungkinkan program menjalankan kode yang berbeda ketika kondisi benar (true) atau salah (false). Adapun ``if...elseif...else`` digunakan untuk memeriksa beberapa kondisi sehingga program dapat menjalankan kode sesuai dengan kondisi yang terpenuhi.
 
 ## Attribute
 | Atribut | Keterangan |
