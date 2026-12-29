@@ -33,7 +33,7 @@ Kelas turunan bisa mendefinisikan ulang method induk dengan nama yang sama (*ove
 
 ## Example
 
-###  code snipet 1: Pewarisan Dasar
+### Code snipet 1: Pewarisan Dasar
 ```php
 <?php
 class Hewan {
@@ -45,7 +45,7 @@ class Kucing extends Hewan {}
 ?>
 ```
 
-###  code snipet 2: Method Tambahan
+### Code snippet 2: Method Tambahan
 ```php
 <?php
 class Kendaraan {
@@ -59,7 +59,7 @@ class Motor extends Kendaraan {
 ?>
 ```
 
-###  code snipet 3: Properti Protected
+### Code snippet 3: Properti Protected
 ```php
 <?php
 class Orang {
@@ -74,7 +74,7 @@ class Siswa extends Orang {
 ?>
 ```
 
-###  code snipet 4: Override dan parent
+### Code snippet 4: Override dan parent
 ```php
 <?php
 class Pegawai {
@@ -88,7 +88,7 @@ echo (new Manajer())->gaji(); // 5000000
 ?>
 ```
 
-###  code snipet 5: Method Final
+### code Snippet 5: Method Final
 ```php
 <?php
 class Bank {
@@ -110,12 +110,12 @@ echo (new Cabang())->kode(); // B01
 - Satu kelas PHP hanya bisa mewarisi satu kelas induk.
 - `parent::` dipakai untuk memanggil method milik induk.
 
-## Spesifications
+## Specifications
 
 - Bahasa: PHP (OOP)
 - Kata kunci: `extends`, `protected`, `final`, `parent`
 
-## Compability
+## Compatibility
 
 | Teknologi | Dukungan | Keterangan |
 |---|---|---|
