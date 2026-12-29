@@ -146,7 +146,12 @@ Di balik layar (Zend Engine), setiap variabel PHP direpresentasikan oleh struktu
 * **Type Casting:** Mendukung konversi manual seperti `(string)`, `(int)`, `(float)`, `(bool)`, dan `(array)`.
 
 ## Compability
-* Didukung pada seluruh versi **PHP** modern (**PHP 7.4, 8.0, 8.1, 8.2, 8.3, dan 8.4**) di berbagai sistem operasi (Linux, Windows, macOS).
+| Platform / Versi PHP | Dukungan |
+| :--- | :--- |
+| PHP 5.x | Didukung (sebagian fitur baru belum tersedia) |
+| PHP 7.x | Didukung penuh |
+| PHP 8.x | Didukung penuh |
+| Windows / macOS / Linux | Didukung penuh (XAMPP, Laragon, dll.) |
 
 ## Reference
 - W3Schools. (n.d.). *PHP Data Types*. Retrieved December 29, 2026, from https://www.w3schools.com/php/php_datatypes.asp
