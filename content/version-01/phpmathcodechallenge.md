@@ -107,10 +107,10 @@ Latihan penggunaan fungsi matematika PHP.
 - Output: Hasil perhitungan numerik.
 
 ## Compability
-**Komponen** | **Keterangan**
--------------|----------------
-`PHP` | Bahasa yang digunakan
-`min()` | Fungsi bawaan PHP
+|**Komponen** | **Keterangan**|
+|-------------|----------------|
+|`PHP` | Bahasa yang digunakan|
+|`min()` | Fungsi bawaan PHP|
 `max()` | Fungsi bawaan PHP
 `sqrt()` | Fungsi bawaan PHP
 
