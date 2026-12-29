@@ -3,8 +3,15 @@ date: 2026-12-27 09:00:00 +0700
 title: PHP Constructor Code Challenge
 group: PHP OOP
 sorts: 4
-terms: Programming, php, oop, constructor, class, object
-owner: Shofi Naqiyya Zahida
+terms: 
+- Programming
+- PHP
+- OOP
+- Constructor
+- Class
+- Object
+owner:
+- Shofi Naqiyya Zahida
 description: Practice creating classes, constructors, and objects in PHP.
 ---
 ## General
