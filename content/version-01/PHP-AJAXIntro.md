@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 22:55+07:00
+date: 2026-12-24T20:55+07:00
 title: "PHP - AJAX Introduction"
 group: "PHP - AJAX"
 sorts: 132
