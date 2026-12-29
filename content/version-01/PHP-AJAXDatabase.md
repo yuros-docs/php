@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 17:40+07:00
+date: 2026-12-24T17:40:00+07:00
 title: "AJAX Database"
 group: "PHP - AJAX"
 sorts: 131
