@@ -4,7 +4,7 @@ title: "PHP Date and Time"
 group: "PHP"
 sorts: 81
 terms: "programming"
-owner: "Lulu Nafisha Lauda"
+owner: "lulu-nafisha-lauda"
 description: "A complete guide on PHP Date and Time functions, explaining how to format dates, set timezones, and create timestamps using date(), time(), mktime(), and strtotime()."
 ---
 
