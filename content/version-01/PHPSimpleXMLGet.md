@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-28
 title: "PHP SimpleXML: Mengambil Nilai Node dan Atribut"
 group: "PHP"
-sorts: 1
+sorts: 128
 terms: "programing"
 owner: Nayla Farah Nursetyowati
 description: "Membaca nilai elemen dan atribut XML dengan SimpleXML di PHP."
