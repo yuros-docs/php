@@ -1,10 +1,11 @@
----
-date: 2026-12-28T09:00:00+07:00
+----
+date: 2026-12-29T09:00:00+07:00
 title: "PHP For Loop"
 group: "php"
 sorts: 39
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "A guide to using the for loop structure in PHP to execute a block of code a specified number of times, including break and continue statements."
 ---
 
