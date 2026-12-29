@@ -4,7 +4,7 @@ title: "PHP include and require Statements"
 group: "php"
 sorts: 63
 terms: "programming"
-owner: Aylaffaiqa
+owner: "Aylaffaiqa"
 description: "Terjemahan materi PHP include and require Statements beserta contoh penerapan kode dan output-nya."
 ---
 
