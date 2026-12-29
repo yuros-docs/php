@@ -1,11 +1,13 @@
-| **date**       | 2026-12-29 09:46:00 +0700                                                                |
-|----------------|------------------------------------------------------------------------------------------|
-| **title**      | PHP OOP - Class Constants                                                                |
-| **group**      | PHP OOP                                                                                  |
-| **sorts**      | 98                                                                                       |
-| **terms**      | programming                                                                              |
-| **owner**      | Kayla Muthmainnah                                                                        |
-| **description**| Translation and documentation regarding Class Contants in PHP Object-Oriented Progamming |
+---
+date: 2026-12-29T09:46:00+07:00
+title: "PHP OOP - Class Constants"
+group: "PHP OOP"
+sorts: 98
+terms: ["programming"]
+owner: ["Kayla Muthmainnah"]
+description: "Translation and documentation regarding Class Constants in PHP Object-Oriented Programming"
+---
+
 
 ## General
 unakan konstanta kelas (class constants) untuk menyimpan nilai tetap di dalam sebuah kelas. Deklarasikan dengan kata kunci const. Namanya bersifat case-sensitive dan, menurut konvensi, ditulis dengan huruf kapital semua.
@@ -15,7 +17,7 @@ Cara mengakses konstanta kelas:
 Dari luar kelas: Tulis nama kelas, operator resolusi cakupan ::, lalu nama konstanta (NamaKelas::NAMA_KONSTANTA).
 Dari dalam kelas: Pakai self:: diikuti nama konstanta (self::NAMA_KONSTANTA).
 
-## Atribute
+## Attribute
 
 | Kata Kunci / Operator | Deskripsi                                              |
 |-----------------------|--------------------------------------------------------| 
@@ -25,10 +27,11 @@ Dari dalam kelas: Pakai self:: diikuti nama konstanta (self::NAMA_KONSTANTA).
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Mendefinisikan dan mengakses konstanta kelas dari luar kelas:
 
+```php
 <?php
 class Goodbye {
   const LEAVING_MESSAGE = "Terima kasih telah mengunjungi W3Schools.com!";
@@ -36,11 +39,13 @@ class Goodbye {
 
 echo Goodbye::LEAVING_MESSAGE;
 ?>
+```
 
-### code snipet 2
+### code snippet 2
 
 Mengakses konstanta kelas dari dalam kelas menggunakan self:::
 
+```php
 <?php
 class Goodbye {
   const LEAVING_MESSAGE = "Terima kasih telah mengunjungi W3Schools.com!";
@@ -52,22 +57,26 @@ class Goodbye {
 $goodbye = new Goodbye();
 $goodbye->byebye();
 ?>
+```
 
-### code snipet 3
+### code snippet 3
 
 Konstanta bertipe angka untuk perhitungan di dalam kelas:
 
+```php
 <?php
 class Lingkaran {
   const PI = 3.14159;
 }
 echo Lingkaran::PI;
 ?>
+```
 
-### code snipet 4
+### code snippet 4
 
 Konstanta dengan modifier visibilitas (public, private, protected):
 
+```php
 <?php
 class Config {
   public const APP_NAME = "MyApp";
@@ -75,17 +84,20 @@ class Config {
 }
 echo Config::APP_NAME;
 ?>
+```
 
-### code snipet 5
+### code snippet 5
 
 Konstanta bernilai array (PHP 5.6+):
 
+```php
 <?php
 class Colors {
   const LIST = ["Merah", "Hijau", "Biru"];
 }
 echo Colors::LIST[0]; // Merah
 ?>
+```
 
 ## Security and Privacy
 Program tidak bisa mengubah konstanta kelas saat berjalan, sehingga konstanta cocok untuk nilai konfigurasi tetap. Jangan tulis kunci rahasia di kode sumber. Simpan di variabel lingkungan atau secret manager. Kalau Anda memakai file .env, keluarkan file itu dari Git dan direktori publik.
@@ -94,11 +106,12 @@ Program tidak bisa mengubah konstanta kelas saat berjalan, sehingga konstanta co
 - Nilai konstanta kelas tidak dapat diubah ulang setelah dideklarasikan.
 - Operator :: digunakan tanpa tanda dolar ($) di depan nama konstanta.
 
-## Spesifications
+## Specifications
 - Bahasa: PHP 8.x (OOP)
 - Kategori: Class Constants
 
-## Compability
+## Compatibility
+
 | Teknologi / Versi PHP | Status Kompatibilitas | Keterangan                               |
 |-----------------------|-----------------------|------------------------------------------|
 | PHP 7.1+	        | Kompatibel penuh      | Mendukung modifier visibilitas pada const|
