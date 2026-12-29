@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T10:01:00+0700
+date: 2026-12-29T10:01:00+07:00
 title: "PHP XML Parsers"
 group: "PHP XML"
 sorts: 130
