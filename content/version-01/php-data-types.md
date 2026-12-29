@@ -4,7 +4,7 @@ title: "PHP Data Types"
 group: "PHP"
 sorts: 21
 terms: "programming"
-owner: "Lulu Nafisha Lauda"
+owner: "lulu-nafisha-lauda"
 description: "A complete guide on PHP Data Types, explaining String, Integer, Float, Boolean, Array, Object, and NULL with practical examples using var_dump()."
 ---
 
