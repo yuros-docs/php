@@ -1,11 +1,12 @@
 ---
-date: 2026-12-27
+date: 2026-12-28T20:13:00+07:00
 title: "Fungsi Matematika PHP (PHP Math Functions)"
 group: "PHP"
 sorts: 1
 terms: "PHP, Math Functions, pi, min, max, abs, sqrt, round, rand, matematika"
 owner: "Maulana Malik Ibrahim"
 description: "Documentation on PHP's built-in mathematical functions for calculating numerical values, finding minimum and maximum values, rounding numbers, and generating random numbers."
+---
 
 # Fungsi Matematika PHP (*PHP Math Functions*)
 
