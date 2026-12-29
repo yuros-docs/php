@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T21:50:16+07:00
 title: "PHP OOP Static Properties"
 group: "PHP"
 sorts: 109
