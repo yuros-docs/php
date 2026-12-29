@@ -106,7 +106,7 @@ Latihan penggunaan fungsi matematika PHP.
 - Jenis operasi: Mencari nilai terkecil, nilai terbesar, dan akar kuadrat.
 - Output: Hasil perhitungan numerik.
 
-## Compability
+## Compatibility
 |**Komponen** | **Keterangan**|
 |-------------|----------------|
 |`PHP` | Bahasa yang digunakan|
