@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28 T09:00:00+07:00
+date: 2026-12-28T09:00:00+07:00
 title: "PHP Math Functions Code Challenge"
 group: "PHP"
-sorts: 46
+sorts: "46"
 terms: "Programming"
 owner: "Divania-Choirunnisa"
 description: "PHP exercises to understand how to use mathematical functions."
@@ -14,20 +14,21 @@ Instruksi:
 2. Tampilkan nilai terbesar dari angka yang sama menggunakan fungsi `max()`, kemudian tambahkan baris baru.
 3. Tampilkan akar kuadrat dari 64 menggunakan fungsi `sqrt()`.
 
-```
+```php
 <?php
 // Write your PHP code below
 echo min(0, 150, -8, -200) . "\n";
 echo max(0, 150, -8, -200) . "\n";
 echo sqrt(64);
+?>
 ```
 
 ## Attribute
 Tidak dibahas secara khusus di halaman.
 ## Example
 Berikut contoh-contohnya:
-###  code snipet 1
-```
+###  code snippet 1
+```php
 <?php
 // Write your PHP code below
 
@@ -39,9 +40,8 @@ echo sqrt(25);
 
 ?>
 ```
-
-###  code snipet 2
-```
+###  code snippet 2
+```php
 <?php
 // Write your PHP code below
 
@@ -53,9 +53,8 @@ echo sqrt(36);
 
 ?>
 ```
-
-###  code snipet 3
-```
+###  code snippet 3
+```php
 <?php
 // Write your PHP code below
 
@@ -67,9 +66,8 @@ echo sqrt(49);
 
 ?>
 ```
-
-###  code snipet 4
-```
+###  code snippet 4
+```php
 <?php
 // Write your PHP code below
 
@@ -82,8 +80,8 @@ echo sqrt(64);
 ?>
 ```
 
-###  code snipet 5
-```
+###  code snippet 5
+```php
 <?php
 // Write your PHP code below
 
@@ -102,7 +100,7 @@ Tidak dibahas secara khusus dalam sumber W3Schools.
 ## Technical Summary
 Latihan penggunaan fungsi matematika PHP.
 
-## Spesifications
+## Specifications
 - Bahasa pemrograman: PHP.
 - Fungsi yang digunakan: `min()`, `max()`, dan `sqrt()`.
 - Jenis operasi: Mencari nilai terkecil, nilai terbesar, dan akar kuadrat.
@@ -111,12 +109,12 @@ Latihan penggunaan fungsi matematika PHP.
 ## Compability
 **Komponen** | **Keterangan**
 -------------|----------------
-`PHP` | Bahasa yng digunakan
-`min()` | Fungsi bawaan php
-`max()` | Fungsi bawaan php
-`sqrt()` | Fungsi bawaan php
+`PHP` | Bahasa yang digunakan
+`min()` | Fungsi bawaan PHP
+`max()` | Fungsi bawaan PHP
+`sqrt()` | Fungsi bawaan PHP
 
 ## Reference
-W3Schools.(n.d.). *PHP Math Functions Code Challenge*. https://www.w3schools.com/php/php_challenges_math.asp
+W3Schools. (n.d.). *PHP Math Functions Code Challenge*. https://www.w3schools.com/php/php_challenges_math.asp
 
 
