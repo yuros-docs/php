@@ -2,7 +2,7 @@
 date: 2026-12-27T01:47:00+07:00
 title: "PHP include and require Statements"
 group: "php"
-sorts: 1
+sorts: 63
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi PHP include and require Statements beserta contoh penerapan kode dan output-nya."
