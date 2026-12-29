@@ -4,7 +4,7 @@ title: "PHP MySQL Database"
 group: "php"
 sorts: 89
 terms: "programming"
-owner: Aylaffaiqa
+owner: "Aylaffaiqa"
 description: "Terjemahan materi PHP MySQL Database beserta contoh penerapan kode dan output-nya."
 ---
 
