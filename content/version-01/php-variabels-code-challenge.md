@@ -4,7 +4,7 @@ title: "PHP Indexed Arrays Code Challenge"
 group: "php"
 sorts: 7
 terms: "programming"
-owner: Aylaffaiqa
+owner: "Aylaffaiqa"
 description: "Terjemahan materi PHP Indexed Arrays Code Challenge beserta contoh penerapan kode dan output-nya."
 ---
 
