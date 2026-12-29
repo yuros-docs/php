@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-28T20:11:00+07:00
 title: "Belajar Mudah dengan PHP Tryit"
 group: "PHP"
 sorts: 1
