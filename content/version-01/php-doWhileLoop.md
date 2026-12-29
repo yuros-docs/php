@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:52:00+07:00
 title: "PHP do while loop"
 group: "PHP"
 sorts: 38
 terms: "programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "Do While loop in PHP is used to execute a command repeatedly while checking a condition after the code is executed, ensuring that the loop runs at least once."
 ---  
 
