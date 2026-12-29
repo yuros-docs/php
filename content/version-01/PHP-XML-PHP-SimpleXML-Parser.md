@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T08:38:00+07:00
 title: "PHP SimpleXML Parser"
 group: "PHP XML"
 sorts: 127
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "A guide to parsing, reading, and handling errors in XML strings and files in PHP using the built-in SimpleXML extension."
 ---
