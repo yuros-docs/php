@@ -25,7 +25,7 @@ echo sqrt(64);
 ## Attribute
 Tidak dibahas secara khusus di halaman.
 ## Example
-
+Berikut contoh-contohnya:
 ###  code snipet 1
 ```
 <?php
