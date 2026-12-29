@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T20:13:00+07:00
+date: 2026-12-29T20:18:00+07:00
 title: "Fungsi Matematika PHP (PHP Math Functions)"
 group: "PHP"
 sorts: 1
