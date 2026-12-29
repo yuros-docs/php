@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "Code Challenge"
 group: "PHP"
-sorts: 20
+sorts: "20"
 terms: "Programming"
 owner: "Divania Choirunnisa"
 description: "test the understanding of PHP Data Types by completing"
@@ -105,9 +105,9 @@ Latihan PHP untuk mengenali tipe data dan penggunaan fungsi var_dump().
 - Output: Menampilkan tipe data dan nilai variabel.
 
 ## Compability
-**Aspek** | **Kompabilitas**
-----------|----------------
-Tidak dibahas pada halaman ini | Tidak dibahas pada halaman ini 
+| **Aspek** | **Kompabilitas** |
+| ----------|---------------- |
+| Tidak dibahas pada halaman ini | Tidak dibahas pada halaman ini |
 ## Reference
 W3Schools.(n.d). *Code Challenge*. https://www.w3schools.com/php/php_challenges_datatypes.asp
 
