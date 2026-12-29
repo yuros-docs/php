@@ -1,10 +1,11 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "PHP Traits"
 group: "php"
 sorts: 110
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "How to overcome single inheritance limitations in PHP Object-Oriented Programming (OOP) using Traits to reuse methods across multiple independent classes."
 ---
 
