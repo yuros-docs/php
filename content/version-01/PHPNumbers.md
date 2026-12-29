@@ -162,7 +162,9 @@ Materi ini membahas jenis data numerik dalam PHP serta fungsi untuk memeriksa ti
 - Konstanta float: `PHP_FLOAT_MAX`, `PHP_FLOAT_MIN`, `PHP_FLOAT_DIG`, dan `PHP_FLOAT_EPSILON`.
 
 ## Compability
-Tidak dibahas secara khusus dalam halaman ini.
+**Aspek** | **Kompabilitas**
+----------|-----------------
+Tidak dibahas secara khusus dalam halaman ini | Tidak dibahas secara khusus dalam halaman ini 
 
 ## Reference
 W3Schools.(n.d.). *PHP Numbers*. https://www.w3schools.com/php/php_numbers.asp
