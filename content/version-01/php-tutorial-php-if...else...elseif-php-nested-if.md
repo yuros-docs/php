@@ -5,7 +5,9 @@ group: "PHP"
 sorts: 31
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "How to write nested if statements inside another if block in PHP for multi-level conditional checks."
+description: "Cara menulis pernyataan `if` bersarang di dalam blok `if` lain di PHP untuk pemeriksaan kondisional bertingkat
+
+."
 ---
 
 ## General
