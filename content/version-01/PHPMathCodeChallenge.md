@@ -3,8 +3,8 @@ date: 2026-12-28 T09:00:00+07:00
 title: "PHP Math Functions Code Challenge"
 group: "PHP"
 sorts: 46
-terms: "PHP Math"
-owner: Divania Choirunnisa
+terms: "Programming"
+owner: "Divania-Choirunnisa"
 description: "PHP exercises to understand how to use mathematical functions."
 ---
 
