@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 09:31:00 +0700
+date: 2026-12-29T09:31:00+07:00
 title: "MySQL Create DB"
 group: "MySQL"
 sorts: 113
