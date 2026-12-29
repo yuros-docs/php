@@ -100,8 +100,30 @@ Output:
 bool(false)
 8
 ```
+## Security and Privacy
+PHP Numbers Code Challenge tidak secara khusus membahas keamanan dan privasi. Namun, pemeriksaan tipe data dapat membantu memastikan nilai yang diproses sesuai dengan kebutuhan program. Validasi input tetap diperlukan apabila angka berasal dari pengguna untuk menghindari data yang tidak sesuai.
 ## Technical Summary
 Fungsi `is_int()` memeriksa tipe `integer`, `var_dump()` menampilkan tipe data dan nilainya, sedangkan `intval()` mengubah nilai menjadi `integer.`
+## Spesifications
+Spesifikasi teknologi yang digunakan meliputi:
+
+- Programming Language: PHP.
+- Data Types: Integer dan Float.
+- Type Checking: Menggunakan fungsi `is_int()`.
+- Value Inspection: Menggunakan fungsi `var_dump()`.
+- Type Conversion: Menggunakan fungsi `intval()`.
+- Output: Menggunakan perintah `echo` dan `var_dump()`.
+## Compability
+| Component | Compatibility |
+|:---|:---|
+| PHP | Mendukung penggunaan tipe data integer dan float. |
+| PHP Integer | Digunakan untuk menyimpan bilangan bulat. |
+| PHP Float | Digunakan untuk menyimpan bilangan desimal. |
+| is_int() | Merupakan fungsi bawaan PHP untuk memeriksa tipe integer. |
+| var_dump() | Digunakan untuk menampilkan informasi tipe dan nilai variabel. |
+| intval() | Digunakan untuk mengubah nilai menjadi integer. |
+| PHP CLI | Dapat digunakan untuk menjalankan contoh program PHP melalui terminal. |
+| Web Server | Dapat dijalankan melalui server yang mendukung PHP. |
 
 ## Reference
 W3Schools. (n.d.). _PHP numbers code challenge._ [W3schools](https://www.w3schools.com/php/php_challenges_numbers.asp)
