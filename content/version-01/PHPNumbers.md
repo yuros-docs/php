@@ -1,10 +1,10 @@
 ---
-date: 2026-12-2T09:00:00+07:00
+date: 2026-12-28T20:00:00+07:00
 title: "PHP Numbers"
 group: "PHP"
 sorts: 49
-terms: "PHP Numbers"
-owner: Divania Choirunnisa
+terms: "Programing"
+owner: "Divania-Choirunnisa"
 description: "understanding numeric data types in PHP, including integers, floats, numeric strings, infinity, and NaN, as well as functions for checking and handling numeric values.."
 ---
 
