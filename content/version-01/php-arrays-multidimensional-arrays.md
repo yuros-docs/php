@@ -2,9 +2,9 @@
 date: 2026-12-27T01:44:00+07:00
 title: "PHP - Multidimensional Arrays"
 group: "php"
-sorts: 1
+sorts: 47
 terms: "programming"
-owner: Aylaffaiqa
+owner: "Aylaffaiqa"
 description: "Terjemahan materi PHP Multidimensional Arrays beserta contoh penerapan kode dan output-nya."
 ---
 
