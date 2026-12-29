@@ -2,7 +2,7 @@
 date: 2026-12-27T01:46:00+07:00
 title: "PHP Indexed Arrays Code Challenge"
 group: "php"
-sorts: 1
+sorts: 7
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi PHP Indexed Arrays Code Challenge beserta contoh penerapan kode dan output-nya."
