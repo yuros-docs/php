@@ -3,11 +3,10 @@ date: 2026-12-29T09:46:00+07:00
 title: "PHP OOP - Class Constants"
 group: "PHP OOP"
 sorts: 98
-terms: ["programming"]
-owner: ["Kayla Muthmainnah"]
+terms: "programming"
+owner: "Kayla Muthmainnah"
 description: "Translation and documentation regarding Class Constants in PHP Object-Oriented Programming"
 ---
-
 
 ## General
 unakan konstanta kelas (class constants) untuk menyimpan nilai tetap di dalam sebuah kelas. Deklarasikan dengan kata kunci const. Namanya bersifat case-sensitive dan, menurut konvensi, ditulis dengan huruf kapital semua.
