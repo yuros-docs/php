@@ -1,167 +1,145 @@
+
 ---
-date: 2026-12-27T01:46:00+07:00
-title: "PHP Indexed Arrays Code Challenge"
+date: 2026-12-25T01:24:00+07:00
+title: "PHP Variables Code Challenge"
 group: "php"
-sorts: 7
+sorts: 6
 terms: "programming"
 owner: "Aylaffaiqa"
-description: "Terjemahan materi PHP Indexed Arrays Code Challenge beserta contoh penerapan kode dan output-nya."
+description: "Terjemahan dan penyelesaian tantangan PHP Variables Code Challenge beserta lima contoh penerapan kode dan output-nya."
 ---
 
 ## General
 
-**PHP Indexed Arrays Code Challenge** menguji manipulasi dasar *indexed array* di PHP—mulai dari inisialisasi daftar berindeks nol, pembaruan elemen berdasarkan nomor indeks, hingga iterasi menggunakan `foreach` untuk menampilkan setiap nilai di baris baru.
+**PHP Variables Code Challenge** menguji pemahaman dasar deklarasi dan penggunaan variabel di PHP melalui latihan penjumlahan sederhana. Pada tantangan inti, variabel `$x` bernilai `5` dan `$y` bernilai `4` dijumlahkan lalu dicetak sehingga menghasilkan `9`.
 
 ## Attribute
 
-- **Judul Halaman:** PHP Indexed Arrays Code Challenge
+- **Judul Halaman:** PHP Variables Code Challenge
 - **Bahasa Pemrograman:** PHP
-- **Topik Utama:** *Indexed array*, mutasi indeks (`$fruits[1]`), loop `foreach`, `implode()`
+- **Topik Utama:** Deklarasi variabel (`$x`, `$y`), operator aritmetika `+`, pencetakan output (`echo`)
 - **Penulis / Penguji:** Aylaffaiqa
-- **Tanggal Pembaruan:** 2026-12-27
-- **Format Keluaran:** Markdown (`.md`) dengan blok kode dan blok `**Output**`
+- **Tanggal Pembaruan:** 2026-12-29
+- **Format Keluaran:** Markdown (`.md`) dengan blok kode dan blok **Output**
 
 ## Example
 
-### code snipet 1
+### Code Snippet 1
 
-Penyelesaian dasar sesuai langkah tantangan dengan mengubah indeks ke-`1` lalu mencetak via `foreach`:
+Penyelesaian dasar sesuai instruksi tantangan menggunakan `echo`:
 
 ```php
 <?php
-$fruits = ["Apple", "Banana", "Cherry"];
-$fruits[1] = "Mango";
-foreach ($fruits as $fruit) {
-    echo $fruit . "\n";
-}
+$x = 5;
+$y = 4;
+echo $x + $y;
 ?>
 ```
 
 **Output**
 
 ```text
-Apple
-Mango
-Cherry
+9
 ```
 
-### code snipet 2
+### Code Snippet 2
 
-Mengubah elemen kedua pada *indexed array* daftar kota:
+Menyimpan hasil penjumlahan ke variabel ketiga sebelum dicetak:
 
 ```php
 <?php
-$cities = ["Jakarta", "Bandung", "Surabaya"];
-$cities[1] = "Yogyakarta";
-foreach ($cities as $city) {
-    echo $city . "\n";
-}
+$x = 5;
+$y = 4;
+$sum = $x + $y;
+echo $sum;
 ?>
 ```
 
 **Output**
 
 ```text
-Jakarta
-Yogyakarta
-Surabaya
+9
 ```
 
-### code snipet 3
+### Code Snippet 3
 
-Menampilkan nomor indeks bersama nilai elemen menggunakan `foreach ($arr as $index => $val)`:
+Menggabungkan teks label dengan hasil penjumlahan menggunakan concatenation:
 
 ```php
 <?php
-$colors = ["Merah", "Kuning", "Biru"];
-$colors[1] = "Hijau";
-foreach ($colors as $index => $color) {
-    echo "$index: $color\n";
-}
+$x = 5;
+$y = 4;
+echo "Jumlah: " . ($x + $y);
 ?>
 ```
 
 **Output**
 
 ```text
-0: Merah
-1: Hijau
-2: Biru
+Jumlah: 9
 ```
 
-### code snipet 4
+### Code Snippet 4
 
-Menambahkan elemen baru ke akhir array setelah memperbarui indeks:
+Memperbarui nilai variabel sebelum dijumlahkan:
 
 ```php
 <?php
-$drinks = ["Kopi", "Teh", "Susu"];
-$drinks[1] = "Cokelat";
-$drinks[] = "Matcha";
-foreach ($drinks as $drink) {
-    echo $drink . "\n";
-}
+$x = 5;
+$y = 4;
+$y += 2;
+echo $x + $y;
 ?>
 ```
 
 **Output**
 
 ```text
-Kopi
-Cokelat
-Susu
-Matcha
+11
 ```
 
-### code snipet 5
+### Code Snippet 5
 
-Mengumpulkan hasil iterasi `foreach` lalu menggabungkannya dengan `implode()`:
+Menjumlahkan variabel bertipe integer dan float:
 
 ```php
 <?php
-$items = ["Apple", "Banana", "Cherry"];
-$items[1] = "Mango";
-$lines = [];
-foreach ($items as $item) {
-    $lines[] = $item;
-}
-echo implode("\n", $lines);
+$x = 5;
+$y = 4.5;
+echo $x + $y;
 ?>
 ```
 
 **Output**
 
 ```text
-Apple
-Mango
-Cherry
+9.5
 ```
 
 ## Security and Privacy
 
-Menampilkan nilai array ke konteks web menggunakan `echo` sebaiknya dilengkapi `htmlspecialchars()` jika elemen berasal dari input pengguna agar terhindar dari *Cross-Site Scripting (XSS)*. Untuk indeks dinamis, validasi batas indeks sebelum penugasan untuk mencegah *warning* atau perubahan kunci yang tidak diinginkan.
+Variabel dengan nilai tetap seperti pada latihan ini tidak membawa risiko keamanan. Pada aplikasi nyata, input pengguna (`$_GET`, `$_POST`) harus divalidasi (misalnya dengan `filter_var()` atau casting eksplisit) dan di-escape dengan `htmlspecialchars()` saat ditampilkan di HTML.
 
 ## Technical Summary
 
-*Indexed array* di PHP memetakan kunci integer berurutan (bawaan mulai dari `0`). Penugasan `$arr[1] = "Mango"` menimpa nilai di tempat (*in-place*), sedangkan `foreach` menyalin nilai elemen secara aman tanpa mengubah posisi pointer internal array aslinya.
+Di PHP, variabel diawali tanda `$`, bersifat *dynamically typed*, dan namanya *case-sensitive*. Operator `+` melakukan penjumlahan numerik jika kedua operan berupa angka atau string numerik.
 
-## Spesifications
+## Specifications
 
-* **Deklarasi:** `["Apple", "Banana", "Cherry"]`
-* **Akses & Mutasi Indeks:** `$fruits[1] = "Mango"`
-* **Append Elemen:** `$drinks[] = "Matcha"`
-* **Iterasi & Penggabungan:** `foreach`, `implode("\n", $lines)`
+- **Deklarasi Variabel:** `$x = 5;`, `$y = 4;`
+- **Operasi Penjumlahan:** `$x + $y`
+- **Keluaran Standar:** `echo`
 
-## Compability
+## Compatibility
 
 | Teknologi / Target | Tingkat Kompatibilitas | Catatan |
-| --- | --- | --- |
-| PHP 7.x / 8.x (CLI, FPM, Web Server) | Penuh | Sintaks *short array* `[]` dan `foreach` didukung penuh |
-| Output Terminal / CLI | Penuh | Karakter `\n` menghasilkan baris baru langsung |
-| Output Browser HTML | Parsial | Gunakan `<pre>` atau `<br>` jika ingin baris baru tampil di HTML |
+|---|---|---|
+| PHP 7.x / 8.x | Penuh | Sintaks variabel dan operator `+` standar |
+| Terminal / CLI | Penuh | Mencetak `9` ke stdout |
+| Browser | Penuh | Ditampilkan sebagai teks `9` |
 
 ## Reference
 
-* The PHP Group. (2025). *Arrays*. PHP Manual. https://www.php.net/manual/en/language.types.array.php
-* The PHP Group. (2025). *foreach*. PHP Manual. https://www.php.net/manual/en/control-structures.foreach.php
-* W3Schools. (2025). *PHP indexed arrays*. W3Schools Online Web Tutorials. https://www.w3schools.com/php/php_arrays_indexed.asp
+- The PHP Group. (n.d.). *Variables*. PHP Manual. https://www.php.net/manual/en/language.variables.php
+- The PHP Group. (n.d.). *Arithmetic operators*. PHP Manual. https://www.php.net/manual/en/language.operators.arithmetic.php
+- W3Schools. (n.d.). *PHP variables*. https://www.w3schools.com/php/php_variables.asp
