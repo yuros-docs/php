@@ -6,7 +6,6 @@ sorts: 83
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on PHP error handling using try-catch-finally, built-in exceptions, custom exceptions, InvalidArgumentException, and DivisionByZeroError."
-
 ---
 
 ## General
