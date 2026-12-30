@@ -6,7 +6,6 @@ sorts: 80
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on cookie management using PHP, covering creation, reading, deletion, visit counters, and cookie security settings."
-
 ---
 
 ## General
