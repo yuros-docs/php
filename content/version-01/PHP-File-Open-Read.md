@@ -1,10 +1,10 @@
 ---
 date: 2026-12-29T10:00:00+07:00
-title: "PHP File Open, Read, and Close"
-group: "PHP"
+title: "php file open, read, and close"
+group: "php"
 sorts: 86
 terms: "programing"
-owner: Muhammad Hafidz Rahman Hakim
+owner: muhammad hafidz rahman hakim
 description: "Penjelasan tentang cara membuka, membaca, dan menutup file menggunakan fungsi PHP."
 ---
 
@@ -161,5 +161,4 @@ Pemilihan mode saat membuka file sangat penting. Mode `r` digunakan untuk membac
 | HTML | Isi file dapat ditampilkan melalui halaman HTML setelah diproses dan diamankan dengan escaping yang tepat. |
 
 ## Reference
-
-- https://www.w3schools.com/php/php_file_open.asp
+W3Schools. (n.d.). PHP file open/read/close. https://www.w3schools.com/php/php_file_open.asp
