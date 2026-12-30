@@ -1,8 +1,8 @@
 ---
 date: 2026-12-29T10:42:00+07:00
 title: "PHP String Functions"
-group: ""
-sorts: 1
+group: "PHP"
+sorts: 60
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
 description: "Dokumentasi fungsi-fungsi PHP untuk menghitung, memeriksa, dan mencari teks di dalam string."
@@ -145,4 +145,4 @@ Ketika menggunakan `strpos()`, lakukan pemeriksaan dengan operator identitas `!=
 
 ## Reference
 
-- https://www.w3schools.com/php/php_string_functions.asp
+W3Schools. (n.d). PHP file open/read. https://www.w3scholls.com/php/php_file_open.asp
