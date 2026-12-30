@@ -2,9 +2,9 @@
 date: 2026-12-28T09:00:00+07:00
 title: "PHP OOP Inheritance"
 group: "PHP"
-sorts: 1
+sorts: 102
 terms: "programing"
-owner: Nayla Farah Nursetyowati
+owner: Nayla-Farah-Nursetyowati
 description: "Pewarisan class di PHP dengan contoh sederhana"
 ---
 
