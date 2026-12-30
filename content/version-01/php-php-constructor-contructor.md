@@ -193,16 +193,17 @@ Katalogisasi (3 SKS)
 
 ## Compatibility
 
-- Teknologi/versi: PHP 7.x dan PHP 8.x.
-- Status: Kompatibel dengan penyesuaian versi.
-- Catatan:
-  - Constructor dasar (`__construct()`) dapat digunakan pada PHP 5+.
-  - Default parameter didukung oleh PHP 5+.
-  - Constructor Property Promotion memerlukan PHP 8.0 atau lebih baru.
-  - Code Snippet 5 hanya dapat dijalankan pada PHP 8.0+.
+| Aspek | Keterangan |
+|---|---|
+| Teknologi/versi | PHP 7.x dan PHP 8.x |
+| Status | Kompatibel dengan penyesuaian versi |
+| Constructor dasar (`__construct()`) | Dapat digunakan pada PHP 5+ |
+| Default parameter | Didukung oleh PHP 5+ |
+| Constructor Property Promotion | Memerlukan PHP 8.0 atau lebih baru |
+| Code Snippet 5 | Hanya dapat dijalankan pada PHP 8.0+ |
 
 ## Reference
 
-The PHP Group. (n.d.). *Constructors and destructors*. PHP Manual. https://www.php.net/manual/en/language.oop5.decon.php
+- The PHP Group. (n.d.). *Constructors and destructors*. PHP Manual. https://www.php.net/manual/en/language.oop5.decon.php
 
-W3Schools. (n.d.). *PHP OOP constructors*. https://www.w3schools.com/php/php_oop_constructor.asp
+- W3Schools. (n.d.). *PHP OOP constructors*. https://www.w3schools.com/php/php_oop_constructor.asp
