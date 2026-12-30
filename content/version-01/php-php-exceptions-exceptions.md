@@ -167,15 +167,16 @@ Pesan: Data tidak ditemukan.
 
 ## Compatibility
 
-- Teknologi/versi: PHP 7.x dan PHP 8.x.
-- Status: Kompatibel.
-- Catatan:
-  - `DivisionByZeroError` tersedia sejak PHP 7.0.
-  - `finally` tersedia sejak PHP 5.5.
-  - `InvalidArgumentException` merupakan exception bawaan PHP.
+| Aspek | Keterangan |
+|---|---|
+| Teknologi/versi | PHP 7.x dan PHP 8.x |
+| Status | Kompatibel |
+| `DivisionByZeroError` | Tersedia sejak PHP 7.0 |
+| `finally` | Tersedia sejak PHP 5.5 |
+| `InvalidArgumentException` | Merupakan exception bawaan PHP |
 
 ## Reference
 
-The PHP Group. (n.d.). *Exceptions*. PHP Manual. https://www.php.net/manual/en/language.exceptions.php
+- The PHP Group. (n.d.). *Exceptions*. PHP Manual. https://www.php.net/manual/en/language.exceptions.php
 
-W3Schools. (n.d.). *PHP exceptions*. https://www.w3schools.com/php/php_exceptions.asp
+- W3Schools. (n.d.). *PHP exceptions*. https://www.w3schools.com/php/php_exceptions.asp
