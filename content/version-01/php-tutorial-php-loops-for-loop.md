@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29T09:00:00+07:00
+date: 2026-12-30T06:00:00+07:00
 title: "PHP For Loop"
-group: "php"
+group: "PHP"
 sorts: 39
-terms: "programing"
+terms: "programming"
 owner:
   - "Andini Aida Ramadhani"
 description: "A guide to using the for loop structure in PHP to execute a block of code a specified number of times, including break and continue statements."
@@ -34,7 +34,7 @@ Struktur penulisan `for ($expression1; $expression2; $expression3)` memiliki tig
 
 Berikut adalah lima contoh penerapan perulangan `for` di dalam bahasa PHP beserta hasil keluarannya:
 
-### code snipet 1
+### Code Snippet 1
 
 ```php
 <?php
@@ -54,7 +54,7 @@ Angka: 4
 Angka: 5
 ```
 
-### code snipet 2
+### Code Snippet 2
 
 ```php
 <?php
@@ -69,7 +69,7 @@ for ($x = 0; $x <= 50; $x += 10) {
 0 10 20 30 40 50
 ```
 
-### code snipet 3
+### Code Snippet 3
 
 ```php
 <?php
@@ -86,7 +86,7 @@ Nomor: 1
 Nomor: 2
 ```
 
-### code snipet 4
+### Code Snippet 4
 
 ```php
 <?php
@@ -102,7 +102,7 @@ for ($x = 1; $x <= 5; $x++) {
 1 2 4 5
 ```
 
-### code snipet 5
+### Code Snippet 5
 
 ```php
 <?php
@@ -129,13 +129,13 @@ Batasi dan validasi nilai batas akhir perulangan apabila berasal dari input peng
 
 **Zend Engine** mengompilasi struktur `for` di PHP menjadi rangkaian instruksi *opcode* lompatan bersyarat (`ZEND_JMP` dan `ZEND_JMPZ`). Variabel penghitung yang dideklarasikan di dalam kepala `for` tetap berada pada lingkup fungsi atau global tempat perulangan tersebut berada.
 
-## Spesifications
+## Specifications
 
 * **Bahasa Pemrograman:** PHP 5, PHP 7, dan PHP 8.x
 * **Engine Eksekusi:** Zend Engine
 * **Sintaks Alternatif:** Mendukung `for (...): ... endfor;` untuk penyematan di dalam templat HTML
 
-## Compability
+## Compatibility
 
 | Lingkungan / Versi PHP | Dukungan `for`, `break`, & `continue` | Keterangan |
 | :--- | :--- | :--- |
