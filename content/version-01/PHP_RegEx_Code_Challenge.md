@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-30T09:00:00+07:00
 title: "Code Challenge"
 group: "PHP"
 sorts: 52
 terms: "programming"
-owner: Bella Safana Azzahra
+owner: "Bella Safana Azzahra"
 description: "This documentation explains PHP regular expressions, including pattern matching, text searching, and text replacement using preg_match() and preg_replace()."
 ---
 
@@ -227,7 +227,7 @@ Pada tantangan W3Schools, terdapat dua fungsi utama yang perlu dipahami:
 1. `preg_match("/w3schools/i", "Visit W3Schools")` menghasilkan `1` karena kata W3Schools ditemukan tanpa memperhatikan perbedaan huruf besar dan kecil.
 2. `preg_replace("/[0-9]/", "", "a1b2c3")` menghasilkan `abc` karena seluruh angka dihapus dari teks.
 
-## Specifications
+## Spesifications
 
 Beberapa spesifikasi teknis yang berkaitan dengan Regular Expressions dalam PHP adalah:
 
