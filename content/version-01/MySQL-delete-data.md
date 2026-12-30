@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:19:00+07:00
+date: 2026-12-30T17:49:00+07:00
 title: "Basis Data PHP MySQL (PHP MySQL Database)"
 group: "PHP"
 sorts: 5
@@ -213,7 +213,7 @@ Menutup koneksi membantu membebaskan sumber daya yang digunakan oleh aplikasi.
 
 PHP juga biasanya menutup koneksi database secara otomatis ketika proses skrip berakhir. Meskipun demikian, menutup koneksi secara eksplisit dapat membantu memperjelas pengelolaan sumber daya program.
 
-## Attributes
+## Attribute
 
 Bagian ini merangkum komponen dan metode penting dalam penggunaan PHP bersama MySQL.
 
@@ -440,7 +440,7 @@ Hal penting yang perlu diingat:
 - Prepared statement membantu melindungi aplikasi dari SQL injection.
 - `close()` digunakan untuk menutup koneksi setelah selesai.
 
-## Specifications
+## Spesifications
 
 - **Bahasa pemrograman:** PHP.
 - **Sistem basis data:** MySQL.
@@ -454,7 +454,7 @@ Hal penting yang perlu diingat:
 - **Keamanan kueri:** Prepared statement.
 - **Pengelolaan sumber daya:** Menutup koneksi setelah operasi selesai.
 
-## Compatibility
+## Compability
 
 | Komponen | Keterangan |
 |---|---|
