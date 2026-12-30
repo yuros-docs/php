@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-30T09:00:00+07:00
 title: "Code Challenge"
 group: "PHP"
 sorts: 27
 terms: "programming"
-owner: Bella Safana Azzahra
+owner: "Bella Safana Azzahra"
 description: "This documentation explains PHP if-else conditional statements, including their syntax, examples, applications, and compatibility."
 ---
 
@@ -206,7 +206,7 @@ Selain `if...else`, PHP juga memiliki bentuk pernyataan kondisional lainnya:
 - **if...elseif...else:** Memeriksa beberapa kondisi secara berurutan.
 - **switch:** Memilih salah satu blok kode berdasarkan nilai yang dibandingkan dengan beberapa pilihan.
 
-## Specifications
+## Spesifications
 
 Beberapa spesifikasi teknis yang berkaitan dengan penggunaan `if...else` dalam PHP adalah:
 
