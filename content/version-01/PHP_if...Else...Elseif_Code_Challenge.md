@@ -4,7 +4,8 @@ title: "Code Challenge"
 group: "PHP"
 sorts: 27
 terms: "programming"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "This documentation explains PHP if-else conditional statements, including their syntax, examples, applications, and compatibility."
 ---
 
