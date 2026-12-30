@@ -95,13 +95,14 @@ Penggunaan Associative Arrays dalam PHP tidak berkaitan dengan pengelolaan keama
 
 ## Technical Summary
 PHP Associative Arrays menggunakan key berupa nama untuk mengakses nilai dalam array. Nilai dapat diakses berdasarkan key, diubah menggunakan key yang sama, dan ditampilkan menggunakan perulangan (foreach)
-## Spesifications
 
+## Spesifications
 Tidak terdapat spesifikasi teknis khusus yang dibahas secara terpisah dalam halaman dokumentasi ini.
 
-## Compability
-
-Tidak terdapat kompatibilitas Rust Output dengan teknologi atau platform lain
+## Compatibility
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 W3Schools. (n.d.). PHP associative arrays. Retrieved 29 December 2026, from https://www.w3schools.com/php/php_arrays_associative.asp
