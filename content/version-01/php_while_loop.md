@@ -1,6 +1,6 @@
 ---
 date: 2026-12-28T00:23:00+07:00
-title: Perulangan while pada PHP (PHP while Loop)
+title: "Perulangan while pada PHP (PHP while Loop)"
 group: PHP
 sorts: 42
 terms: "programming"
