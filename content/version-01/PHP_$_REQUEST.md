@@ -76,9 +76,12 @@ echo $emailAman !== "" ? $emailAman : "Email belum diisi";
 - Bahasa: PHP (Superglobal `$_REQUEST`).
 - Sumber data tercakup: `$_GET`, `$_POST`, `$_COOKIE`.  
 
-## Compability 
-- Tersedia sebagai variabel bawaan di lingkungan PHP standar yang mendukung superglobal.
-- Perilaku pemrosesan tetap bergantung pada konfigurasi server dan sanitasi input di sisi aplikasi.  
+## Compability
+
+| Aspek | Status | Keterangan |
+| :--- | :---: | :--- |
+| Ketersediaan variabel | Bawaan (Built-in) | Tersedia di lingkungan PHP standar yang mendukung superglobal. |
+| Perilaku pemrosesan | Kondisional | Bergantung pada konfigurasi server dan sanitasi input di sisi aplikasi. |
 
 ## Reference 
 - W3Schools. (n.d.). PHP $_REQUEST superglobal. W3Schools. [https://www.w3schools.com/php/php_superglobals_request.asp]
