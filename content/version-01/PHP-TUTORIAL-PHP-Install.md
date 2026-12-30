@@ -8,7 +8,6 @@ owner: "Kayla Muthmainnah"
 description: "Translation and documentation on how to set up a development environment and install PHP"
 ---
 
-
 ## General
 PHP adalah bahasa scripting sisi server (server-side). Untuk mulai menggunakan PHP, Anda memiliki dua pilihan:
 1. Menggunakan layanan web host yang mendukung PHP dan MySQL.
@@ -46,13 +45,17 @@ Skrip PHP pertama ("My first PHP script!"):
 
 Mengecek versi PHP di terminal/Command Prompt:
 
+```bash
 php -v
+```
 
 ### code snippet 3
 
 Menjalankan built-in web server PHP di komputer lokal:
 
+```bash
 php -S localhost:8000
+```
 
 ### code snippet 4
 
@@ -81,7 +84,7 @@ Jangan biarkan file yang memanggil phpinfo() dapat diakses publik di server prod
 ## Technical Summary
 - Server menjalankan kode PHP, lalu mengirim hasilnya ke browser, umumnya berupa HTML.
 
-## Specification
+## Specifications
 - Bahasa: PHP 8.x
 - Ekstensi File: .php
 
