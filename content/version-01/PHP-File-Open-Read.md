@@ -1,8 +1,8 @@
 ---
 date: 2026-12-29T10:00:00+07:00
 title: "PHP File Open, Read, and Close"
-group: ""
-sorts: 1
+group: "PHP"
+sorts: 86
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
 description: "Penjelasan tentang cara membuka, membaca, dan menutup file menggunakan fungsi PHP."
