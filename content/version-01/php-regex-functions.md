@@ -1,7 +1,7 @@
 ---
-date: 2026-12-27 10:56:00 +0700
-tittle: "PHP RegEx Functions"
-Group: "PHP"
+date: 2026-12-27T10:56:00+07:00
+title: "PHP RegEx Functions"
+group: "PHP"
 sorts: 53
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
@@ -228,13 +228,13 @@ Array
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
-## Techncal Summary
+## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
