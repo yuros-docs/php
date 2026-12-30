@@ -179,6 +179,6 @@ Cookie `tema` dibuat dengan nilai `gelap` dan masa berlaku 24 jam. Pengaturan `s
 
 ## Reference
 
-The PHP Group. (n.d.). *setcookie*. PHP Manual. https://www.php.net/manual/en/function.setcookie.php
+- The PHP Group. (n.d.). *setcookie*. PHP Manual. https://www.php.net/manual/en/function.setcookie.php
 
-W3Schools. (n.d.). *PHP cookies*. https://www.w3schools.com/php/php_cookies.asp
+- W3Schools. (n.d.). *PHP cookies*. https://www.w3schools.com/php/php_cookies.asp
