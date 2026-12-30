@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-30T09:00:00+07:00
 title: "PHP If Operators"
 group: "PHP"
 sorts: 29
 terms: "programming"
-owner: Bella Safana Azzahra
+owner: "Bella Safana Azzahra"
 description: "This documentation explains PHP comparison and logical operators used in if statements, including their functions, syntax, examples, and applications."
 ---
 
@@ -244,7 +244,7 @@ Hal-hal penting yang perlu dipahami:
 
 Perlu diperhatikan bahwa operator `and` dan `&&` memiliki perbedaan tingkat prioritas (*precedence*). Begitu juga dengan `or` dan `||`. Oleh karena itu, penggunaan tanda kurung dapat membantu memperjelas urutan evaluasi kondisi.
 
-## Specifications
+## Spesifications
 
 Beberapa spesifikasi teknis yang berkaitan dengan PHP If Operators adalah:
 
@@ -270,7 +270,7 @@ Comparison Operators dan Logical Operators merupakan bagian dari fitur dasar PHP
 | JavaScript | Dapat dikombinasikan | JavaScript dapat digunakan bersama PHP untuk membangun aplikasi web interaktif. |
 | MySQL | Dapat dikombinasikan | PHP dapat memeriksa dan mengolah data yang diperoleh dari database menggunakan operator kondisi. |
 | Apache | Didukung | Dapat menjalankan aplikasi PHP melalui konfigurasi server yang sesuai. |
-| Nginx | Didukung | Dapat menjalankan aplikasi PHP melalui PHP-FPM atau konfigurasi yang sesuai. |
+| Nginx | Didukung | Dapat menjalankan PHP melalui PHP-FPM atau konfigurasi yang sesuai. |
 
 ## Reference
 
