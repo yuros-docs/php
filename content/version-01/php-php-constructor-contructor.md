@@ -6,7 +6,6 @@ sorts: 100
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on using constructors in PHP OOP, covering __construct(), default parameter values, object property initialization, and Constructor Property Promotion."
-
 ---
 
 ## General
