@@ -4,7 +4,8 @@ title: "PHP If Operators"
 group: "PHP"
 sorts: 29
 terms: "programming"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "This documentation explains PHP comparison and logical operators used in if statements, including their functions, syntax, examples, and applications."
 ---
 
