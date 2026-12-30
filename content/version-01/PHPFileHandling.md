@@ -2,9 +2,9 @@
 date: 2026-12-28T09:00:00+07:00
 title: "PHP File Handling"
 group: "PHP"
-sorts: 1
+sorts: 85
 terms: "programing"
-owner: Nayla Farah Nursetyowati 
+owner: Nayla-Farah-Nursetyowati 
 description: "Membaca, menulis, dan menghapus file dengan PHP"
 ---
 
