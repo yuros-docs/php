@@ -125,12 +125,12 @@ Penggunaan Sorting Arrays dalam PHP tidak berkaitan dengan pengelolaan keamanan 
 PHP Sorting Arrays menyediakan 6 fungsi untuk mengurutkan elemen array, fungsi `sort()` dan `rsort` digunakan untuk indexed array, sedangkan `asort()`, `arsort()`,`ksort`, dan `krsort()` digunakan untuk associative array. Pengurutan dapat dilakukan secara naik atau turun berdasarlan value atau key.
 
 ## Spesifications
-
 Tidak terdapat spesifikasi teknis khusus yang dibahas secara terpisah dalam halaman dokumentasi ini.
 
-## Compability
-
-Tidak terdapat kompatibilitas Sorting Arrays dengan teknologi atau platform lain
+## Compatibility
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 w3schools. (n.d.). PHP sorting arrays. Retrieved 29 December 2026, from https://www.w3schools.com/PHP/php_arrays_sort.asp
