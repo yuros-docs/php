@@ -3,7 +3,7 @@ date: 2026-12-28T00:23:00+07:00
 title: Perulangan while pada PHP (PHP while Loop)
 group: PHP
 sorts: 42
-terms: "programming" , php, loop, while, break, continue, endwhile
+terms: "programming", php, loop, while, break, continue, endwhile
 owner: Muhammad Syafiq Misy'al
 description: A comprehensive guide on using `while` loops in PHP, controlling flow with `break` and `continue`, the alternative `endwhile` syntax, and step increments.
 ---
