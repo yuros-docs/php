@@ -2,9 +2,9 @@
 date: 2026-12-28T09:00:00+07:00
 title: "PHP SimpleXML: Mengambil Nilai Node dan Atribut"
 group: "PHP"
-sorts: 1
+sorts: 128
 terms: "programing"
-owner: Nayla Farah Nursetyowati
+owner: "nayla-farah-nursetyowati"
 description: "Membaca nilai elemen dan atribut XML dengan SimpleXML di PHP."
 ---
 
@@ -57,7 +57,7 @@ File `books.xml`:
 </bookstore>
 ```
 
-###  code snipet 1
+### code snippet 1
 
 **Mengambil nilai node**
 
@@ -82,7 +82,7 @@ Pengingat
 Jangan lupa rapat hari Senin!
 ```
 
-###  code snipet 2
+### code snippet 2
 
 **Mengambil node dari elemen tertentu**
 
@@ -103,7 +103,7 @@ Senja di Kota
 Learning PHP
 ```
 
-###  code snipet 3
+### code snippet 3
 
 **Perulangan nilai node**
 
@@ -126,7 +126,7 @@ Senja di Kota, Rina, 2024, 75000
 Learning PHP, John Doe, 2025, 120000
 ```
 
-###  code snipet 4
+### code snippet 4
 
 **Mengambil nilai atribut**
 
@@ -147,7 +147,7 @@ NOVEL
 en
 ```
 
-###  code snipet 5
+### code snippet 5
 
 **Perulangan nilai atribut**
 
