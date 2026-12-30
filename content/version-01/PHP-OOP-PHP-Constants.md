@@ -9,7 +9,7 @@ description: "Translation and documentation regarding Class Constants in PHP Obj
 ---
 
 ## General
-unakan konstanta kelas (class constants) untuk menyimpan nilai tetap di dalam sebuah kelas. Deklarasikan dengan kata kunci const. Namanya bersifat case-sensitive dan, menurut konvensi, ditulis dengan huruf kapital semua.
+Gunakan konstanta kelas (class constants) untuk menyimpan nilai tetap di dalam sebuah kelas. Deklarasikan dengan kata kunci const. Namanya bersifat case-sensitive dan, menurut konvensi, ditulis dengan huruf kapital semua.
 
 Cara mengakses konstanta kelas:
 
