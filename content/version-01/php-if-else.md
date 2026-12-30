@@ -105,13 +105,14 @@ The number is equal to 10.
 
 ## Technical Summary
 PHP If...Else memungkinkan program menjalankan kode berdasarkan hasil pemeriksaan kondisi. Pernyataan `if` digunakan untuk memeriksa kondisi, `else` digunakan ketika kondisi bernilai salah, sedangkan `elseif ` digunakan untuk memeriksa kondisi tambahan. Oleh karena itu, program dapat menentukan bagian kode yang dijalankan berdasarkan kondisi yang terpenuhi.
-## Spesifications
 
+## Spesifications
 Tidak terdapat spesifikasi teknis khusus yang dibahas secara terpisah dalam halaman dokumentasi ini.
 
-## Compability
-
-Tidak terdapat kompatibilitas dengan teknologi atau platform lain
+## Compatibility
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 W3schools. (n.d.). PHP if...else statements. Retrieved 29 December 2026, from https://www.w3schools.com/php/php_if_else_if.asp
