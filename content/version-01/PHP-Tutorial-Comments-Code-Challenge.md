@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 09:26:00 +0700
+date: 2026-12-29T09:26:00+07:00
 title: "PHP Comments Code Challenge"
 group: "PHP"
 sorts: 15
