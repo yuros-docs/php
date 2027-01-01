@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 13:00:00+07:00
+date: 2026-12-27T13:00:00+07:00
 title: "PHP Forms URL and E-mail"
 group: "PHP"
 sorts: 77
