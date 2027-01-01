@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27T18:10:00+0700
+date: 2026-12-27T18:10:00+07:00
 title: PHP MySQL Limit Data Selections
 group: MYSQL Database
 sorts: 5
@@ -56,15 +56,6 @@ $sql = "SELECT * FROM Products LIMIT 3 OFFSET 3";
 Penggunaan `LIMIT` dan `OFFSET` tidak secara langsung menyediakan fitur keamanan atau perlindungan privasi. Keduanya hanya mengatur jumlah dan posisi data yang diambil dari database.
 
 Dalam penggunaannya, query SQL tetap perlu memperhatikan keamanan, terutama ketika menggunakan input dari pengguna. Penggunaan prepared statements dapat membantu mengurangi risiko SQL injection.
-## Specifications
-Spesifikasi teknologi yang digunakan meliputi:
-
-- Programming Language: PHP.
-- Database Management System: MySQL.
-- SQL Statement: SELECT.
-- LIMIT: Menentukan jumlah maksimum baris yang ditampilkan.
-- OFFSET: Menentukan jumlah baris yang dilewati sebelum pengambilan data.
-- Query Format: Mendukung penggunaan LIMIT dengan OFFSET maupun format koma.
 ## Technical Summary
 `LIMIT` digunakan untuk membatasi jumlah data yang ditampilkan, sedangkan `OFFSET` menentukan posisi awal pengambilan data. Keduanya membantu menampilkan data secara bertahap dari tabel MySQL.
 ## Spesifications
