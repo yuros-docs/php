@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 18:10:00 +0700
+date: 2026-12-27T18:10:00+0700
 title: PHP MySQL Limit Data Selections
 group: MYSQL Database
 sorts: 5
@@ -9,7 +9,7 @@ description: Limiting the number of data displayed from a MySQL table using LIMI
 ---
 ## General
 MySQL LIMIT digunakan untuk membatasi jumlah data yang ditampilkan melalui perintah SELECT.
-## Attributes
+## Attribute
 ### 1. LIMIT
 `LIMIT` digunakan untuk menentukan jumlah data yang ingin ditampilkan.
 ### 2. OFFSET
@@ -67,7 +67,7 @@ Spesifikasi teknologi yang digunakan meliputi:
 - Query Format: Mendukung penggunaan LIMIT dengan OFFSET maupun format koma.
 ## Technical Summary
 `LIMIT` digunakan untuk membatasi jumlah data yang ditampilkan, sedangkan `OFFSET` menentukan posisi awal pengambilan data. Keduanya membantu menampilkan data secara bertahap dari tabel MySQL.
-## Specifications
+## Spesifications
 Spesifikasi teknologi yang digunakan meliputi:
 
 - Programming Language: PHP.
