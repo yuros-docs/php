@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 09:00:00 +0700
+date: 2026-12-27T09:00:00+0700
 title: PHP Numbers Code Challenge
 group: PHP Tutorial
 sorts: 48
@@ -9,13 +9,11 @@ description: Practice using numbers and data type checking functions in PHP.
 ---
 ## General
 PHP Numbers Code Challenge adalah latihan untuk memahami penggunaan angka dalam PHP melalui beberapa instruksi coding.
-## Attributes
-
+## Attribute
 ### 1. Integer dan Float
 PHP memiliki dua jenis angka, yaitu `integer` untuk bilangan bulat dan `float` untuk bilangan desimal.
 ### 2. is_int()
 Fungsi `is_int()` digunakan untuk memeriksa apakah suatu nilai termasuk `integer`. Hasilnya berupa `true` atau `false`.
-
 ### 3. var_dump()
 Fungsi `var_dump()` digunakan untuk menampilkan tipe data dan nilai suatu variabel.
 ### 4. intval()
@@ -103,14 +101,14 @@ bool(false)
 PHP Numbers Code Challenge tidak secara khusus membahas keamanan dan privasi. Namun, pemeriksaan tipe data dapat membantu memastikan nilai yang diproses sesuai dengan kebutuhan program. Validasi input tetap diperlukan apabila angka berasal dari pengguna untuk menghindari data yang tidak sesuai.
 ## Technical Summary
 Fungsi `is_int()` memeriksa tipe `integer`, `var_dump()` menampilkan tipe data dan nilainya, sedangkan `intval()` mengubah nilai menjadi `integer.`
-## Specifications
+## Spesifications
 - Programming Language: PHP.
 - Data Types: Integer dan Float.
 - Type Checking: Menggunakan fungsi `is_int()`.
 - Value Inspection: Menggunakan fungsi `var_dump()`.
 - Type Conversion: Menggunakan fungsi `intval()`.
 - Output: Menggunakan perintah `echo` dan `var_dump()`.
-## Compatibility
+## Compability
 | Component | Compatibility |
 |:---|:---|
 | PHP | Mendukung penggunaan tipe data integer dan float. |
@@ -121,6 +119,5 @@ Fungsi `is_int()` memeriksa tipe `integer`, `var_dump()` menampilkan tipe data d
 | intval() | Digunakan untuk mengubah nilai menjadi integer. |
 | PHP CLI | Dapat digunakan untuk menjalankan contoh program PHP melalui terminal. |
 | Web Server | Dapat dijalankan melalui server yang mendukung PHP. |
-
 ## Reference
 W3Schools. (n.d.). _PHP numbers code challenge._ [W3schools](https://www.w3schools.com/php/php_challenges_numbers.asp)
