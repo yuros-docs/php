@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 16:00:00+07:00
+date: 2026-12-27T16:00:00+07:00
 title: "PHP MySQL Connect"
 group: "PHP"
 sorts: 112
