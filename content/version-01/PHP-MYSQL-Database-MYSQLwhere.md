@@ -1,7 +1,7 @@
 ---
-date: 2026-12-27 12:03:00 +0700
-tittle: "PHP MYSQL Database MYSQL Where"
-Group: "PHP"
+date: 2026-12-27T12:03:00+07:00
+title: "PHP MYSQL Database MYSQL Where"
+group: "PHP"
 sorts: 125
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
@@ -271,13 +271,13 @@ Stok: 5
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
-## Techncal Summary
+## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
