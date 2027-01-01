@@ -205,5 +205,4 @@ Katalogisasi (3 SKS)
 ## Reference
 
 - The PHP Group. (n.d.). *Constructors and destructors*. PHP Manual. https://www.php.net/manual/en/language.oop5.decon.php
-
 - W3Schools. (n.d.). *PHP OOP constructors*. https://www.w3schools.com/php/php_oop_constructor.asp
