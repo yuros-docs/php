@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 10:00:00+07:00
+date: 2026-12-27T10:00:00+07:00
 title: "PHP Syntax"
 group: "PHP"
 sorts: 70
