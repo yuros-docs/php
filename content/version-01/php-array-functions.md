@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 07:00:00+07:00
+date: 2026-12-27T07:00:00+07:00
 title: "PHP Array Functions"
 group: "PHP"
 sorts: 3
