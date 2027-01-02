@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 13:07:00 +0700
+date: 2026-12-27T13:07:00+07:00
 title: PHP Break Statement
 group: PHP Loops
 sorts: 35
